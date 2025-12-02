@@ -1,0 +1,187 @@
+.custom-navbar-color{
+    background-image: linear-gradient(#044E3B, #27CA9E) !important;
+}
+
+.footer-color{
+    background-color: #B4DDD2;
+}
+
+body{
+    padding-top: 60px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* RESET DASAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* RESET DASAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Ganti dengan font yang diinginkan */
+    line-height: 1.6;
+    background-color: #f0f0f0; /* Latar belakang untuk body */
+}
+
+/* ========================================= */
+/* BAGIAN HEADER (HIJAU TUA DENGAN GAMBAR) */
+/* ========================================= */
+
+.header-section {
+    position: relative;
+    height: 500px; 
+    color: white;
+    /* Jalur ini mengarahkan dari folder 'css' ke folder 'assets/photos' */
+    background-image: url('/assets/photos/foto.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* UBAH GRADASI INI: */
+    /* Gradasi bergerak dari warna solid ke transparan, berakhir sepenuhnya transparan di 25% */
+    background-image: linear-gradient(to right, #02906B 0%, rgba(2, 144, 107, 0.7) 15%, transparent 25%);
+    
+    /* Pastikan warna teks dan penempatan konten tetap */
+    display: flex;
+    align-items: flex-end; 
+    padding: 40px; 
+}
+
+.header-content h1 {
+    font-size: 2,5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.header-content h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* ========================================= */
+/* BAGIAN KONTEN UTAMA (HIJAU MUDA) */
+/* ========================================= */
+
+.main-content-section {
+    /* HAPUS background-color: #38766B; */
+    
+    /* GANTI dengan linear-gradient: */
+    background-image: linear-gradient(to left, #02906B, #04B98B); 
+    box-shadow: 0 0 20px rgba(4, 185, 139, 0.7);
+    
+    color: white;
+    padding: 40px 60px;
+    margin-top: -50px; /* Sedikit naik untuk menimpa header (opsional) */
+    position: relative; /* Agar z-index bekerja jika menimpa */
+    z-index: 10;
+    border-radius: 25px; /* Sesuai dengan gambar yang Anda berikan */
+    max-width: 1200px;
+    margin: -50px auto 40px auto; /* Tengah di layar besar */
+}
+
+/* Paragraf Intro */
+.intro-paragraph,
+.closing-paragraph,
+.sector-description {
+    margin-bottom: 20px;
+    font-size: 1em;
+}
+
+/* Fokus Industri Kami Heading */
+.focus-heading {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    /* Tambahkan garis bawah/pemisah jika perlu */
+}
+
+/* Daftar Sektor */
+.sector-list {
+    margin-top: 20px;
+}
+
+.sector-item {
+    margin-bottom: 30px;
+}
+
+.sector-title {
+    font-size: 1.25em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    /* Warna atau dekorasi khusus jika diinginkan */
+}
+
+.client-example-heading {
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* Daftar Poin */
+.sector-item ul {
+    list-style-type: none; /* Hilangkan bullet default */
+    padding-left: 20px;
+}
+
+.sector-item ul li {
+    margin-bottom: 5px;
+    position: relative;
+}
+
+/* Membuat Bullet Kustom (Kotak atau Titik Hijau terang) */
+.sector-item ul li::before {
+    content: "•"; /* Ganti dengan karakter kustom jika perlu, misalnya kotak: "\25A0" */
+    color: #ffffff; /* Warna kuning emas dari gambar (perkiraan) */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Paragraf Penutup */
+.closing-paragraph {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3); /* Garis pemisah */
+    font-style: italic;
+}
+
+/* Responsif Sederhana */
+@media (max-width: 768px) {
+    .header-section {
+        height: 300px;
+    }
+    .header-overlay {
+        padding: 20px;
+    }
+    .header-content h1 {
+        font-size: 2em;
+    }
+    .header-content h2 {
+        font-size: 1.2em;
+    }
+    .main-content-section {
+        padding: 30px 20px;
+    }
+}
